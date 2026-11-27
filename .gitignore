@@ -1,0 +1,14 @@
+# Data files (too large for GitHub)
+data/raw/
+data/clean/
+*.duckdb
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets
+kaggle.json
+.env
